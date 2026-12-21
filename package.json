@@ -1,0 +1,19 @@
+{
+  "name": "bus-finding-funding-prototype",
+  "private": true,
+  "description": "Prototype of Find funding for your business, for trying out design changes",
+  "license": "MIT",
+  "engines": {
+    "node": "26.x"
+  },
+  "scripts": {
+    "dev": "govuk-prototype-kit dev",
+    "serve": "govuk-prototype-kit serve",
+    "start": "govuk-prototype-kit start"
+  },
+  "dependencies": {
+    "@govuk-prototype-kit/common-templates": "3.0.1",
+    "govuk-frontend": "6.6.0",
+    "govuk-prototype-kit": "14.0.6"
+  }
+}
