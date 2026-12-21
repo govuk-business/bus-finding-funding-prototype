@@ -1,0 +1,55 @@
+name: Deploy
+
+on:
+  push:
+    branches: [prototype]
+
+permissions:
+  contents: read
+
+jobs:
+  # Puts the prototype branch on Heroku. If the prototype does not start, the
+  # deploy stops and the last working version stays on the website.
+  # Skipped until HEROKU_APP_NAME is set. See "Heroku" in README.md.
+  deploy:
+    if: vars.HEROKU_APP_NAME != ''
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    environment: heroku
+    # One at a time, and a deploy that has started is never stopped part way.
+    concurrency:
+      group: deploy-heroku
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Heroku needs the full history.
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      - name: Check the prototype starts
+        env:
+          NODE_ENV: production
+          PASSWORD: only-for-this-check
+          PORT: 3000
+        run: |
+          npm start &
+          curl --silent --show-error --fail --output /dev/null \
+            --retry 30 --retry-delay 1 --retry-connrefused \
+            --header 'X-Forwarded-Proto: https' \
+            http://localhost:3000/manage-prototype/password
+
+      - name: Deploy to Heroku
+        env:
+          HEROKU_API_KEY: ${{ secrets.HEROKU_API_KEY }}
+          HEROKU_APP_NAME: ${{ vars.HEROKU_APP_NAME }}
+        run: |
+          git -c credential.helper='!f() { echo username=heroku; echo "password=$HEROKU_API_KEY"; }; f' \
+            push --force "https://git.heroku.com/$HEROKU_APP_NAME.git" HEAD:refs/heads/main
