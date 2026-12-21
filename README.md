@@ -44,9 +44,13 @@ Then open http://localhost:3000.
 
 The website asks for a password before showing any page. The password is set in Heroku, under **Settings > Config Vars**, as `PASSWORD`. If it is not set, the website shows an error instead of the prototype.
 
-To connect a new Heroku app:
+Each push to the `prototype` branch runs the [Deploy workflow](.github/workflows/deploy.yml), which checks that the home page loads and then puts it on Heroku. If the check fails, the last working version stays on the website. The **Actions** tab on GitHub shows whether a deploy worked.
 
-1. Set `PASSWORD` under **Settings > Config Vars**.
-2. Under **Deploy**, choose **GitHub** and connect this repository.
-3. Under **Automatic deploys**, choose the `prototype` branch and select **Enable Automatic Deploys**.
-4. Select **Deploy Branch** once, to put the first version live.
+To set up a new Heroku app:
+
+1. In Heroku, set `PASSWORD` under **Settings > Config Vars**.
+2. In GitHub, under **Settings > Environments > heroku**, add an environment secret called `HEROKU_API_KEY`. The key is in Heroku under **Account settings > API Key**. Use a key from a Heroku account that can only reach this app, because anyone who can push to this repository could use it.
+3. In GitHub, under **Settings > Secrets and variables > Actions > Variables**, add a **repository variable** called `HEROKU_APP_NAME` with the name of the app. An environment variable will not work. Until this is set, deploys are skipped.
+4. In GitHub, under **Actions > Deploy**, select **Run workflow** and choose the `prototype` branch.
+
+Do not connect the app to GitHub in Heroku. That would give Heroku access to every repository the person connecting it can reach.

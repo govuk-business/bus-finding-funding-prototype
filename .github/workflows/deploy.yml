@@ -1,0 +1,64 @@
+name: Deploy
+
+on:
+  push:
+    branches: [prototype]
+  # To deploy again without a change. Choose the prototype branch.
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  # Puts the prototype branch on Heroku. If the home page does not load, the
+  # deploy stops and the last working version stays on the website.
+  # Skipped until HEROKU_APP_NAME is set. See "Heroku" in README.md.
+  deploy:
+    if: vars.HEROKU_APP_NAME != ''
+    runs-on: ubuntu-26.04
+    timeout-minutes: 15
+    environment: heroku
+    # One at a time, and a deploy that has started is never stopped part way.
+    concurrency:
+      group: deploy-heroku
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # Heroku needs the full history.
+          fetch-depth: 0
+          persist-credentials: false
+
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+
+      - run: npm ci
+
+      # Password off, so that this loads the home page and finds mistakes in it.
+      - name: Check the home page loads
+        env:
+          NODE_ENV: production
+          USE_AUTH: "false"
+          PORT: 3000
+        run: |
+          node_modules/.bin/govuk-prototype-kit start &
+          trap "kill $!" EXIT
+          curl --silent --show-error --fail --output /dev/null \
+            --retry 20 --retry-delay 1 --retry-connrefused \
+            --header 'X-Forwarded-Proto: https' \
+            http://localhost:3000/
+
+      - name: Deploy to Heroku
+        env:
+          HEROKU_API_KEY: ${{ secrets.HEROKU_API_KEY }}
+          HEROKU_APP_NAME: ${{ vars.HEROKU_APP_NAME }}
+        run: |
+          if [ -z "$HEROKU_API_KEY" ]; then
+            echo "::error::HEROKU_API_KEY is not set in the heroku environment. See README.md."
+            exit 1
+          fi
+          git -c credential.helper= \
+            -c credential.helper='!f() { echo username=heroku; echo "password=$HEROKU_API_KEY"; }; f' \
+            push --force "https://git.heroku.com/$HEROKU_APP_NAME.git" HEAD:refs/heads/main
