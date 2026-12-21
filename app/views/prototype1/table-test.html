@@ -1,0 +1,93 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  GOV.UK page template – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block containerStart %}
+  {{ govukBackLink({
+    text: "Back"
+  }) }}
+{% endblock %}
+
+{% block content %}
+
+
+
+<h1 class="govuk-heading-l">Relevant funding for your timeline and goals</h1>
+
+<div class="govuk-width-container">
+    <ul class="govuk-grid-row card-group">
+        <li class="govuk-grid-column-one-third card-group__item">
+            <div class="card card--clickable" data-test="global-search">
+                <h2 class="govuk-heading-m card__heading">
+                    <a class="govuk-link card__link govuk-link--no-visited-state" href="#" onclick="showAlert()">
+                      <span class="numeric-data__item govuk-heading-xl govuk-!-margin-bottom-0">7</span> Grants</a>
+                </h2>
+                <!--<p class="govuk-body card__description">Search for someone in any establishment, or who has been released.</p>-->
+            </div>
+        </li>
+        <li class="govuk-grid-column-one-third card-group__item">
+            <div class="card card--clickable" data-test="manage-prisoner-whereabouts">
+                <h2 class="govuk-heading-m card__heading">
+                    <a class="govuk-link card__link govuk-link--no-visited-state" href="#" onclick="showAlert()">
+                      <span class="numeric-data__item govuk-heading-xl govuk-!-margin-bottom-0">14</span> loans</a>
+                </h2>
+                <!--<p class="govuk-body card__description">View unlock lists and manage attendance.</p>-->
+            </div>
+        </li>
+        <li class="govuk-grid-column-one-third card-group__item">
+            <div class="card card--clickable" data-test="use-of-force">
+                <h2 class="govuk-heading-m card__heading">
+                    <a class="govuk-link card__link govuk-link--no-visited-state" href="#" onclick="showAlert()">
+                      <span class="numeric-data__item govuk-heading-xl govuk-!-margin-bottom-0">12</span> Training and networking opportunities</a>
+                </h2>
+                <!--<p class="govuk-body card__description">Manage and view incident reports and statements.</p>-->
+            </div>
+        </li>
+    </ul>
+</div>
+
+
+<table class="govuk-table">
+  <caption class="govuk-table__caption govuk-table__caption--m">Grants</caption>
+  <thead class="govuk-table__head">
+    <tr class="govuk-table__row">
+      <th scope="col" class="govuk-table__header">Name</th>
+      <th scope="col" class="govuk-table__header">Amount</th>
+      <th scope="col" class="govuk-table__header">Match funding</th>
+      <th scope="col" class="govuk-table__header">Decision time</th>
+      <th scope="col" class="govuk-table__header">Eligibility</th>
+      <th scope="col" class="govuk-table__header"></th>
+    </tr>
+  </thead>
+  <tbody class="govuk-table__body">
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Boiler upgrade scheme</a></th>
+      <td class="govuk-table__cell">£2500 to £9000</td>
+      <td class="govuk-table__cell">Yes</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell">
+              <ul class="govuk-list govuk-list--bullet"><li>Employer has employees in England</li><li>Apprentice&#39;s workplace is in England</li><li>Apprentice meets apprenticeship eligibility requirements</li><li>Uses an approved apprenticeship standard</li></ul>
+      </td>
+      <td class="govuk-table__cell"><a href="">Add to shortlist</a></td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">National Lottery Project Grants</a></th>
+      <td class="govuk-table__cell">£1000 to £10000</td>
+      <td class="govuk-table__cell">Not needed</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell"><a href="">Add to shortlist</a></td>
+    </tr>
+   <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">National Lottery Heritage Fund</a></th>
+      <td class="govuk-table__cell">From £10000</td>
+      <td class="govuk-table__cell">Not needed</td>
+      <td class="govuk-table__cell">Varies</td>
+      <td class="govuk-table__cell"><a href="">Add to shortlist</a></td>
+    </tr>
+  </tbody>
+</table>
+
+
+{% endblock %}

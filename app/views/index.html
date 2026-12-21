@@ -5,15 +5,150 @@
 {% block content %}
 
 <div class="govuk-grid-row">
-  <div class="govuk-grid-column-two-thirds">
+  <div class="govuk-grid-column-full">
 
-    {% include "govuk-prototype-kit/includes/homepage-top.njk" %}
+    
 
     <h1 class="govuk-heading-xl">
-      {{ serviceName }}
+      {{ serviceName }} prototypes
     </h1>
 
-    {% include "govuk-prototype-kit/includes/homepage-bottom.njk" %}
+
+    <div class="govuk-accordion" data-module="govuk-accordion" id="accordion-default">
+      <div class="govuk-accordion__section">
+        <div class="govuk-accordion__section-header">
+          <h2 class="govuk-accordion__section-heading">
+            <span class="govuk-accordion__section-button" id="accordion-default-heading-1">
+              First prototype
+            </span>
+          </h2>
+        </div>
+        <div id="accordion-default-content-1" class="govuk-accordion__section-content">
+          <h3 class="govuk-heading-s">Date created</h3>
+          <p>December 2026</p>
+
+          
+          {{ govukTag({
+            text: "In progress"
+          }) }}
+          <hr class="govuk-section-break govuk-section-break--m">
+
+
+
+
+          <h3 class="govuk-heading-s">What it is</h3>
+          <p>Add content...</p>
+
+          <h3 class="govuk-heading-s">Hypoetheses to test</h3>
+          <p>Add content...</p>
+
+          <table class="govuk-table">
+          <caption class="govuk-table__caption govuk-table__caption--m">Page list</caption>
+          <thead class="govuk-table__head">
+            <tr class="govuk-table__row">
+              <th scope="col" class="govuk-table__header">Link</th>
+              <th scope="col" class="govuk-table__header">Error pages</th>
+              <th scope="col" class="govuk-table__header">Notes</th>
+              <th scope="col" class="govuk-table__header">Confidence</th>
+            </tr>
+          </thead>
+          <tbody class="govuk-table__body">
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="prototype1/tables-anchor-links" class="govuk-link govuk-link--no-visited-state">WIP - Matching results - Cards with anchor links</a></td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell">
+                {{govukTag({
+                  text: "Not tested",
+                  classes: "govuk-tag--grey"
+                })}}
+              </td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="prototype1/tabs" class="govuk-link govuk-link--no-visited-state">WIP - Matching results - Tabs</td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> 
+                {{govukTag({
+                  text: "Not tested",
+                  classes: "govuk-tag--grey"
+                })}}
+              </td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="prototype1/cards" class="govuk-link govuk-link--no-visited-state">WIP - Matching results - Cards</td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> 
+                {{govukTag({
+                  text: "Not tested",
+                  classes: "govuk-tag--grey"
+                })}}
+              </td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="prototype1/cards-grants" class="govuk-link govuk-link--no-visited-state">WIP - Matching results - Cards - Grants subpage</td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> 
+                {{govukTag({
+                  text: "Not tested",
+                  classes: "govuk-tag--grey"
+                })}}
+              </td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="prototype1/cards-grants-best-match" class="govuk-link govuk-link--no-visited-state">WIP - Matching results - Cards - Grants subpage, best matches</td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> 
+                {{govukTag({
+                  text: "Not tested",
+                  classes: "govuk-tag--grey"
+                })}}
+              </td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="prototype1/grant-example" class="govuk-link govuk-link--no-visited-state">WIP - Funding details page</td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> 
+                {{govukTag({
+                  text: "Not tested",
+                  classes: "govuk-tag--grey"
+                })}}
+              </td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="prototype1/cards-all-best-match" class="govuk-link govuk-link--no-visited-state">WIP - Matching results - Cards - Best matches with elgibility</td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> 
+                {{govukTag({
+                  text: "Not tested",
+                  classes: "govuk-tag--grey"
+                })}}
+              </td>
+            </tr>
+            <tr class="govuk-table__row">
+              <td class="govuk-table__cell"><a href="prototype1/cards-all-best-match-no-eligibility" class="govuk-link govuk-link--no-visited-state">WIP - Matching results - Cards - Best matches with no elgibility</td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> </td>
+              <td class="govuk-table__cell"> 
+                {{govukTag({
+                  text: "Not tested",
+                  classes: "govuk-tag--grey"
+                })}}
+              </td>
+            </tr>
+          </tbody>
+        </table>
+
+        </div>
+      </div>
+     
+    
+    </div>
   </div>
 </div>
 

@@ -1,0 +1,161 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  National Lottery Project Grants – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block containerStart %}
+  {{ govukBackLink({
+    text: "Back",
+    href: "javascript:window.history.back()"
+  }) }}
+{% endblock %}
+
+{% block content %}
+
+  <div class="govuk-grid-row">
+    <div class="govuk-grid-column-two-thirds">
+
+      <span class="govuk-caption-l">Arts Council England</span>
+      <h1 class="govuk-heading-l">
+        National Lottery Project Grants
+      </h1>
+
+      
+
+      <p>
+        Artists, museums, libraries and community organisations can get funding for projects that help more people take part in culture, creativity and learning.
+      </p>
+<p class="govuk-body-s">Details last checked 9 September 2026</p>
+      <hr class="govuk-section-break govuk-section-break--l govuk-section-break--visible">
+
+<button type="submit" class="govuk-button govuk-button--secondary" data-module="govuk-button">
+        Add to shortlist<span class="govuk-visually-hidden">: Momentum Loan</span>
+      </button>
+      
+
+      <dl class="govuk-summary-list">
+
+        <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Match for your business
+    </dt>
+    <dd class="govuk-summary-list__value" >
+      {{govukTag({
+          text: "Best",
+          classes: "govuk-tag--green"
+        })}}
+    </dd>
+    
+  </div>
+  
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Grant amount
+    </dt>
+    <dd class="govuk-summary-list__value">
+      £2500 to £90000
+    </dd>
+    
+  </div>
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      How much it pays
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Not stated by funding provider
+    </dd>
+    
+  </div>
+  
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Match funding
+    </dt>
+    <dd class="govuk-summary-list__value">
+      Not needed
+    </dd>
+    
+  </div>
+  
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Typical decision time
+    </dt>
+    <dd class="govuk-summary-list__value">
+      8 weeks for applications of £30,000 or less
+    </dd>
+    
+  </div>
+  
+
+  
+  <div class="govuk-summary-list__row">
+    <dt class="govuk-summary-list__key">
+      Eligibility
+    </dt>
+    <dd class="govuk-summary-list__value">
+      <ul class="govuk-list govuk-list--bullet"><li>Activity benefits people in England</li><li>Arts, museum or library project</li><li>Applicant meets Arts Council England eligibility requirements</li></ul>
+    </dd>
+    
+  </div>
+  
+
+</dl>
+
+
+
+
+
+<a class="gem-c-button govuk-button govuk-button--start govuk-!-margin-bottom-3 " role="button" id="button-id-09e75760" aria-labelledby="button-id-09e75760 info-text-id-8e5a2bce" data-module="govuk-button" data-ga4-attributes="{&quot;event_name&quot;:&quot;navigation&quot;,&quot;type&quot;:&quot;start button&quot;}" draggable="false" href="https://www.artscouncil.org.uk/ProjectGrants/national-lottery-project-grants-guidance-library">  <span>
+    Find out more
+  </span>
+  <svg class="govuk-button__start-icon govuk-!-display-none-print" xmlns="http://www.w3.org/2000/svg" width="17.5" height="19" viewBox="0 0 33 40" focusable="false" aria-hidden="true">
+    <path fill="currentColor" d="M0 0h13l20 20-20 20H0l20-20z" />
+  </svg>
+</a>
+
+
+
+  <p class="govuk-body-s">on the Arts Council website (opens in new tab)</p>
+
+     <!-- <p>
+        <a class="govuk-link" href="https://www.artscouncil.org.uk/ProjectGrants/national-lottery-project-grants-guidance-library" target="_blank" rel="noopener noreferrer">Find out more about  National Lottery Project Grants (opens in new tab)</a>.
+      </p>-->
+
+
+
+     
+    </div>
+
+    <div class="govuk-grid-column-one-third">
+
+      {% call govukInsetText({ classes: "guidance-panel" }) %}
+   <h2 class="govuk-heading-m">Is this right for you?</h2>
+   <p>Your business is a good match for a National Lottery Project Grant because:</p>
+   
+   <ul class="govuk-list govuk-list--bullet">
+     <li>You are a new business</li>
+     <li>You are based in Birmingham</li>
+     <li>You want £25,000</li>
+     <li>You are prepared to invest £10,000 of your own money</li>
+   </ul>
+
+{% endcall %}
+
+    </div>
+
+
+
+
+  </div>
+
+{% endblock %}

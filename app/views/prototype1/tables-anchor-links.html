@@ -1,0 +1,477 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Relevant funding for your timeline and goals – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block containerStart %}
+  {{ govukBackLink({
+    text: "Back"
+  }) }}
+{% endblock %}
+
+{% block content %}
+
+
+
+<h1 class="govuk-heading-l">Relevant funding for your timeline and goals</h1>
+
+  <div class="govuk-inset-text">
+  <p class="govuk-body">These results are based on the opportunity profile for <strong>NEW ADVENTURES IN PIXELS LTD</strong>.</p>
+      <p class="govuk-body"><a class="govuk-link" href="#">Change your opportunity profile</a></p>
+      <p class="govuk-body"><a class="govuk-link" href="#">View your shortlist</a></p>
+</div>
+
+
+<div class="govuk-width-container">
+    <ul class="govuk-grid-row card-group">
+        <li class="govuk-grid-column-one-quarter card-group__item">
+            <div class="card card--clickable" data-test="global-search">
+                <h2 class="govuk-heading-m card__heading">
+                    <a class="govuk-link card__link govuk-link--no-visited-state" href="#anchor-grant" onclick="showAlert()">
+                      <span class="numeric-data__item govuk-heading-xl govuk-!-margin-bottom-0">7</span> Grants</a>
+                </h2>
+                <!--<p class="govuk-body card__description">Search for someone in any establishment, or who has been released.</p>-->
+            </div>
+        </li>
+        <li class="govuk-grid-column-one-quarter card-group__item">
+            <div class="card card--clickable" data-test="manage-prisoner-whereabouts">
+                <h2 class="govuk-heading-m card__heading">
+                    <a class="govuk-link card__link govuk-link--no-visited-state" href="#anchor-loans" onclick="showAlert()">
+                      <span class="numeric-data__item govuk-heading-xl govuk-!-margin-bottom-0">8</span> loans</a>
+                </h2>
+                <!--<p class="govuk-body card__description">View unlock lists and manage attendance.</p>-->
+            </div>
+        </li>
+        <li class="govuk-grid-column-one-quarter card-group__item">
+            <div class="card card--clickable" data-test="manage-prisoner-whereabouts">
+                <h2 class="govuk-heading-m card__heading">
+                    <a class="govuk-link card__link govuk-link--no-visited-state" href="#anchor-equity" onclick="showAlert()">
+                      <span class="numeric-data__item govuk-heading-xl govuk-!-margin-bottom-0">3</span> Equity finance opportunities</a>
+                </h2>
+                <!--<p class="govuk-body card__description">View unlock lists and manage attendance.</p>-->
+            </div>
+        </li>
+        <li class="govuk-grid-column-one-quarter card-group__item">
+            <div class="card card--clickable" data-test="use-of-force">
+                <h2 class="govuk-heading-m card__heading">
+                    <a class="govuk-link card__link govuk-link--no-visited-state" href="#anchor-training" onclick="showAlert()">
+                      <span class="numeric-data__item govuk-heading-xl govuk-!-margin-bottom-0">2</span> Training and networking opportunities</a>
+                </h2>
+                <!--<p class="govuk-body card__description">Manage and view incident reports and statements.</p>-->
+            </div>
+        </li>
+    </ul>
+</div>
+
+
+
+
+
+<h2 class="govuk-heading-m govuk-!-margin-top-9" id="anchor-grant">Grants</h2>
+    <p class="govuk-body govuk-!-width-two-thirds">A grant is an award of money given to a business for a specific purpose. You do not have to pay a grant back, but there may be a long application process.</p>
+
+<table class="govuk-table govuk-!-margin-bottom-9">
+
+  <thead class="govuk-table__head">
+    <tr class="govuk-table__row ">
+      <th scope="col" class="govuk-table__header best-match">Name</th>
+      <th scope="col" class="govuk-table__header best-match">Amount</th>
+      <th scope="col" class="govuk-table__header best-match">Decision time</th>
+      <th scope="col" class="govuk-table__header best-match">Your eligibility</th>
+      <th scope="col" class="govuk-table__header best-match">Application complexity</th>
+    </tr>
+  </thead>
+
+  
+  <tbody class="govuk-table__body">
+    <tr class="govuk-table__row best-match-row">
+      <th scope="row" class="govuk-table__header" >
+        <p class="govuk-!-font-weight-bold govuk-!-margin-bottom-2"><a href="grant-example" class="govuk-link govuk-link--no-visited-state">National Lottery Project Grants</a></p>
+        <p class="govuk-body-s govuk-!-margin-bottom-0">Best match for your business</p>
+      </th>
+      <td class="govuk-table__cell">£2500 to £90000</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Standard",
+          classes: "govuk-tag--green"
+        })}}
+      </td>
+    </tr>
+
+    
+   <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header" ><a href="#" class="govuk-link govuk-link--no-visited-state">National Lottery Heritage Fund</a></th>
+      <td class="govuk-table__cell" >£1000 to £10000</td>
+      <td class="govuk-table__cell" >8 weeks</td>
+      <td class="govuk-table__cell" >
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell" >
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+    </tr>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Youth Job Grants</a></th>
+      <td class="govuk-table__cell">£3000</td>
+      <td class="govuk-table__cell">10 working days</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Easy",
+          classes: "govuk-tag--green"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Apprenticeship Funding</a></th>
+      <td class="govuk-table__cell">£1500 to £27000</td>
+      <td class="govuk-table__cell">4 weeks</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}
+      </td>
+      <td class="govuk-table__cell">      
+        {{govukTag({
+          text: "Complex",
+          classes: "govuk-tag--orange"
+        })}}
+      </td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Northern Powerhouse Grants</a></th>
+      <td class="govuk-table__cell">£1000 to £10000</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+    </tr>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Yorkshire Forward Grants</a></th>
+      <td class="govuk-table__cell">£3000</td>
+      <td class="govuk-table__cell">10 working days</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Easy",
+          classes: "govuk-tag--green"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">UK Business Grants</a></th>
+      <td class="govuk-table__cell">£1500 to £27000</td>
+      <td class="govuk-table__cell">4 weeks</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}
+      </td>
+      <td class="govuk-table__cell">      
+        {{govukTag({
+          text: "Complex",
+          classes: "govuk-tag--orange"
+        })}}
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+
+
+<h2 class="govuk-heading-m govuk-!-margin-top-9" id="anchor-loans">Loans</h2>
+    <p class="govuk-body govuk-!-width-two-thirds">Loans allow you to borrow a lump sum and pay this back over time. A fixed repayment schedule means you know how much you’ll be paying each month, but you will also have to pay interest and charges.</p>
+
+<table class="govuk-table govuk-!-margin-bottom-9">
+  <thead class="govuk-table__head">
+    <tr class="govuk-table__row">
+      <th scope="col" class="govuk-table__header">Name</th>
+      <th scope="col" class="govuk-table__header">Amount</th>
+      <th scope="col" class="govuk-table__header">Interest rate</th>
+      <th scope="col" class="govuk-table__header">Repayment length</th>
+      <th scope="col" class="govuk-table__header">Fees</th>
+      <th scope="col" class="govuk-table__header">Your eligibility</th>
+      <th scope="col" class="govuk-table__header">Application complexity</th>
+    </tr>
+  </thead>
+  <tbody class="govuk-table__body">
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Momentum Loan</a></th>
+      <td class="govuk-table__cell">£2500 to £90000</td>
+      <td class="govuk-table__cell">6.5%</td>
+      <td class="govuk-table__cell">15 years</td>
+      <td class="govuk-table__cell">4.5% arrangement fee. Early repayment charge of 3.5% of the settlement figure.</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Easy",
+          classes: "govuk-tag--green"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Community Business Fund</a></th>
+      <td class="govuk-table__cell">£5000 to £250000</td>
+      <td class="govuk-table__cell">7.5%</td>
+      <td class="govuk-table__cell">15 years</td>
+      <td class="govuk-table__cell">	Subject to Key Fund lending terms and due diligence requirements</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Easy",
+          classes: "govuk-tag--green"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Flexible Finance</a></th>
+      <td class="govuk-table__cell">£5000 to £300000</td>
+      <td class="govuk-table__cell">Rates vary</td>
+      <td class="govuk-table__cell">15 years</td>
+      <td class="govuk-table__cell">	Subject to Key Fund lending terms and due diligence requirements</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Funding Circle</a></th>
+      <td class="govuk-table__cell">£10000 to £750000</td>
+      <td class="govuk-table__cell">Rates vary</td>
+      <td class="govuk-table__cell">15 years</td>
+      <td class="govuk-table__cell">	1.5% administration fee</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Complex",
+          classes: "govuk-tag--orange"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Growth Guarantee Scheme</a></th>
+      <td class="govuk-table__cell">Up to £2,000,000</td>
+      <td class="govuk-table__cell">Rates vary</td>
+      <td class="govuk-table__cell">Repayment terms vary</td>
+      <td class="govuk-table__cell">	Fees vary by accredited lender</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Easy",
+          classes: "govuk-tag--green"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Revenue-Based Finance</a></th>
+      <td class="govuk-table__cell">£10,000 to £500,000</td>
+      <td class="govuk-table__cell">No fixed interest rate</td>
+      <td class="govuk-table__cell">No fixed repayment term</td>
+      <td class="govuk-table__cell">Fixed funding cost agreed before funding is issued</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Easy",
+          classes: "govuk-tag--green"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Start Up Loans</a></th>
+      <td class="govuk-table__cell">£500 to £25,000</td>
+      <td class="govuk-table__cell">Fixed at 7.5% a year</td>
+      <td class="govuk-table__cell">1 to 5 years</td>
+      <td class="govuk-table__cell">No setup fees and no early repayment charges</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Enterprise Loans</a></th>
+      <td class="govuk-table__cell">£25,001 to £250,000</td>
+      <td class="govuk-table__cell">9% to 15% above Bank of England base rate</td>
+      <td class="govuk-table__cell">Up to 5 years</td>
+      <td class="govuk-table__cell">4% arrangement fee</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Complex",
+          classes: "govuk-tag--orange"
+        })}}</td>
+    </tr>
+  
+  </tbody>
+</table>
+
+
+
+<h2 class="govuk-heading-m govuk-!-margin-top-9" id="anchor-equity">Equity finance opportunities</h2>
+    <p class="govuk-body govuk-!-width-two-thirds">Equity finance is when people invest money in your company in exchange for a share in ownership. You do not have to repay the money that investors give you, but equity finance usually involves giving investors a say in decision-making.</p>
+
+    
+
+<table class="govuk-table govuk-!-margin-bottom-9">
+
+  <thead class="govuk-table__head">
+    <tr class="govuk-table__row">
+      <th scope="col" class="govuk-table__header">Name</th>
+      <th scope="col" class="govuk-table__header">Investment type</th>
+      <th scope="col" class="govuk-table__header">Your eligibility</th>
+      <th scope="col" class="govuk-table__header">Application complexity</th>
+    </tr>
+  </thead>
+  <tbody class="govuk-table__body">
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Life Sciences Investment Programme</a></th>
+      <td class="govuk-table__cell">Growth capital</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Complex",
+          classes: "govuk-tag--orange"
+        })}}</td>
+    </tr>
+   <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Investor Pathways Capital</a></th>
+      <td class="govuk-table__cell">Growth capital</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Complex",
+          classes: "govuk-tag--orange"
+        })}}</td>
+    </tr>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Patient Capital Funds</a></th>
+      <td class="govuk-table__cell">Growth capital</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Complex",
+          classes: "govuk-tag--orange"
+        })}}</td>
+    </tr>
+    
+  </tbody>
+</table>
+
+
+<h2 class="govuk-heading-m govuk-!-margin-top-9" id="anchor-training">Training and networking opportunities</h2>
+    <p class="govuk-body govuk-!-width-two-thirds">Based on your location we've find a mix of local networking meetups, business workshops, and sector-specific training.</p>
+
+    
+
+<table class="govuk-table govuk-!-margin-bottom-9">
+
+  <thead class="govuk-table__head">
+    <tr class="govuk-table__row">
+      <th scope="col" class="govuk-table__header">Name</th>
+      <th scope="col" class="govuk-table__header">Support type</th>
+      <th scope="col" class="govuk-table__header">Your eligibility</th>
+    </tr>
+  </thead>
+  <tbody class="govuk-table__body">
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">In Business Networking</a></th>
+      <td class="govuk-table__cell">Networking</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+
+    </tr>
+   <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Business Networking Course</a></th>
+      <td class="govuk-table__cell">Training</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+
+    </tr>
+    </tr>
+
+    
+  </tbody>
+</table>
+
+{% endblock %}

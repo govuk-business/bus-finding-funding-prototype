@@ -1,0 +1,158 @@
+{% extends "layouts/main.html" %}
+
+{% block pageTitle %}
+  Grants – {{ serviceName }} – GOV.UK Prototype Kit
+{% endblock %}
+
+{% block containerStart %}
+  {{ govukBackLink({
+    text: "Back",
+    href: "javascript:window.history.back()"
+  }) }}
+{% endblock %}
+
+{% block content %}
+
+
+
+<h1 class="govuk-heading-l">Grants</h1>
+
+  <p class="govuk-body govuk-!-width-two-thirds">A grant is an award of money given to a business for a specific purpose. You do not have to pay a grant back, but there may be a long application process.</p>
+
+    
+
+<table class="govuk-table">
+
+  <thead class="govuk-table__head">
+    <tr class="govuk-table__row">
+      <th scope="col" class="govuk-table__header">Name</th>
+      <th scope="col" class="govuk-table__header">Amount</th>
+      <th scope="col" class="govuk-table__header">Decision time</th>
+      <th scope="col" class="govuk-table__header">Your eligibility</th>
+      <th scope="col" class="govuk-table__header">Application complexity</th>
+    </tr>
+  </thead>
+  <tbody class="govuk-table__body">
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="grant-example" class="govuk-link govuk-link--no-visited-state">National Lottery Project Grants</a></th>
+      <td class="govuk-table__cell">£2500 to £90000</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Standard",
+          classes: "govuk-tag--green"
+        })}}</td>
+    </tr>
+   <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">National Lottery Heritage Fund</a></th>
+      <td class="govuk-table__cell">£1000 to £10000</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+    </tr>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Youth Job Grants</a></th>
+      <td class="govuk-table__cell">£3000</td>
+      <td class="govuk-table__cell">10 working days</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Easy",
+          classes: "govuk-tag--green"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Apprenticeship Funding</a></th>
+      <td class="govuk-table__cell">£1500 to £27000</td>
+      <td class="govuk-table__cell">4 weeks</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}
+      </td>
+      <td class="govuk-table__cell">      
+        {{govukTag({
+          text: "Complex",
+          classes: "govuk-tag--orange"
+        })}}
+      </td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Northern Powerhouse Grants</a></th>
+      <td class="govuk-table__cell">£1000 to £10000</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+    </tr>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Yorkshire Forward Grants</a></th>
+      <td class="govuk-table__cell">£3000</td>
+      <td class="govuk-table__cell">10 working days</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--yellow"
+        })}}</td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Easy",
+          classes: "govuk-tag--green"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">UK Business Grants</a></th>
+      <td class="govuk-table__cell">£1500 to £27000</td>
+      <td class="govuk-table__cell">4 weeks</td>
+      <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Good",
+          classes: "govuk-tag--green"
+        })}}
+      </td>
+      <td class="govuk-table__cell">      
+        {{govukTag({
+          text: "Complex",
+          classes: "govuk-tag--orange"
+        })}}
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+
+
+
+
+    
+
+    
+
+{% endblock %}
