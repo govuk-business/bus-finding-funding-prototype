@@ -1,0 +1,166 @@
+<!-- Grants -->
+
+<h2 class="govuk-heading-l" id="anchor-grant">Grants </h2>
+
+  <p class="govuk-body govuk-!-width-two-thirds">A grant is an award of money given to a business for a specific purpose. You do not have to pay a grant back, but there may be a long application process.</p>
+
+
+
+<table class="govuk-table">
+  <caption class="govuk-table__caption govuk-table__caption--m">Best matches for your business</caption>
+  <thead class="govuk-table__head">
+    <tr class="govuk-table__row">
+      <th scope="col" class="govuk-table__header">Name</th>
+      <th scope="col" class="govuk-table__header">Amount</th>
+      <th scope="col" class="govuk-table__header">Decision time</th>
+      <th scope="col" class="govuk-table__header">Eligibility</th>
+      <th scope="col" class="govuk-table__header">Match to your business</th>
+    </tr>
+  </thead>
+  <tbody class="govuk-table__body">
+    <tr class="govuk-table__row best-match-row">
+      <th scope="row" class="govuk-table__header" >
+        <p class="govuk-!-font-weight-bold"><a href="grant-example-best-match" class="govuk-link govuk-link--no-visited-state">National Lottery Project Grants</a></p>
+      </th>
+      <td class="govuk-table__cell">£2500 to £90000</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell">
+              <ul class="govuk-list govuk-list--bullet"><li>Activity benefits people in England</li><li>Arts, museum or library project</li><li>Applicant meets Arts Council England eligibility requirements</li></ul></td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Best",
+          classes: "govuk-tag--green"
+        })}}
+      </td>
+    </tr>
+    <tr class="govuk-table__row best-match-row">
+      <th scope="row" class="govuk-table__header" >
+        <p class="govuk-!-font-weight-bold"><a href="grant-example" class="govuk-link govuk-link--no-visited-state">National Lottery Heritage Fund</a></p>
+      </th>
+      <td class="govuk-table__cell">£1000 to £10000</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell">
+                <ul class="govuk-list govuk-list--bullet"><li>Project supports heritage</li><li>Delivers public benefit</li><li>Meets programme requirements</li><li>Applicant is an eligible organisation</li></ul>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Best",
+          classes: "govuk-tag--green"
+        })}}
+      </td>
+    </tr>
+  </tbody>
+  </table>
+
+  {% call govukDetails({
+  summaryText: "Why are these the best match for my business?"
+}) %}
+  Different funds have different eligibility criteria. Your business matches well with these selected funds.
+{% endcall %}
+
+
+
+<table class="govuk-table govuk-!-margin-top-9 ">
+  <caption class="govuk-table__caption govuk-table__caption--m">Other grants you may be interested in</caption>
+<thead class="govuk-table__head">
+    <tr class="govuk-table__row">
+      <th scope="col" class="govuk-table__header">Name</th>
+      <th scope="col" class="govuk-table__header">Amount</th>
+      <th scope="col" class="govuk-table__header">Decision time</th>
+      <th scope="col" class="govuk-table__header">Eligibility</th>
+      <th scope="col" class="govuk-table__header">Match to your business</th>
+    </tr>
+  </thead>
+  <tbody class="govuk-table__body">
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Youth Job Grants</a></th>
+      <td class="govuk-table__cell">£3000</td>
+      <td class="govuk-table__cell">10 working days</td>
+      <td class="govuk-table__cell">
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Operating in Great Britain</li>
+          <li>Registered with HMRC</li>
+          <li>Trading for at least 6 months</li>
+          <li>Recruiting a young person aged 18 to 24</li>
+          <li>Young person has been unemployed and claiming Universal Credit for at least 6 months</li>
+          <li>Job is registered with the scheme</li>
+        </ul></td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--grey"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Apprenticeship Funding</a></th>
+      <td class="govuk-table__cell">£1500 to £27000</td>
+      <td class="govuk-table__cell">4 weeks</td>
+      <td class="govuk-table__cell">
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Employer has employees in England</li>
+          <li>Apprentice&#39;s workplace is in England</li>
+          <li>Apprentice meets apprenticeship eligibility requirements</li>
+          <li>Uses an approved apprenticeship standard</li>
+        </ul>
+      </td>
+      <td class="govuk-table__cell">      
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--grey"
+        })}}
+      </td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Northern Powerhouse Grants</a></th>
+      <td class="govuk-table__cell">£1000 to £10000</td>
+      <td class="govuk-table__cell">8 weeks</td>
+      <td class="govuk-table__cell">
+          <ul class="govuk-list govuk-list--bullet">
+            <li>Operating in Great Britain</li>
+            <li>Registered with HMRC</li>
+            <li>Trading for at least 12 months</li>
+          </ul>
+      </td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--grey"
+        })}}</td>
+    </tr>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">UK Business Grants</a></th>
+      <td class="govuk-table__cell">£3000</td>
+      <td class="govuk-table__cell">10 working days</td>
+      <td class="govuk-table__cell">
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Operating in Great Britain</li>
+          <li>Registered with HMRC</li>
+          <li>Trading for at least 12 months</li>
+        </ul></td>
+        <td class="govuk-table__cell">
+        {{govukTag({
+          text: "Medium",
+          classes: "govuk-tag--grey"
+        })}}</td>
+    </tr>
+    <tr class="govuk-table__row">
+      <th scope="row" class="govuk-table__header"><a href="#" class="govuk-link govuk-link--no-visited-state">Music Growth Fund</a></th>
+      <td class="govuk-table__cell">£1500 to £27000</td>
+      <td class="govuk-table__cell">4 weeks</td>
+      <td class="govuk-table__cell">
+        <ul class="govuk-list govuk-list--bullet">
+          <li>Must support new music created or performed by living UK-based artists or music creators</li>
+          <li>Applicant must be an eligible UK-based music business or organisation</li>
+          <li>Project must demonstrate growth potential and effective use of funding</li>
+      </td>
+      <td class="govuk-table__cell">      
+        {{govukTag({
+          text: "Low",
+          classes: "govuk-tag--orange"
+        })}}
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<!-- End of Grants -->
